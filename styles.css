@@ -1,0 +1,75 @@
+body {
+background-color: #c6a9a3;
+/* display: flex; */
+}
+h1, p {
+color: #ec4646;
+}
+p {
+font-size: 30px;
+}
+
+.parent {
+    display:flex;
+  justify-content: space-evenly;
+  
+}
+.name {
+    align-self: center;
+    /* margin:50px; */
+}
+
+.bild{ 
+    /* 
+     align-self: flex-end;
+     margin: 20px;
+     */
+} 
+
+.price{
+    text-align: center;
+     /* align-self: center; */
+   /*margin-left: 500px; */
+}
+
+del {
+background-color: #d6b0b1;
+display: inline-block;
+transform: rotate(20deg);
+border-radius: 10px;
+padding: 10px;
+border: 3px solid black;
+}
+
+ins {
+background-color: #fce38a;
+display: inline-block;
+transform: rotate(-20deg);
+border-radius: 10px;
+padding: 10px;
+border: 3px solid black;
+text-decoration: none;
+}
+@media all and (max-width:820px) {
+  .bild{
+    width: 100%;
+  }
+
+
+/* 
+    .parent{ display:flex;
+    flex-direction: column;}
+    /* .img{ height: 10px;} */
+    /* h1{ font-size: 50px;
+    margin: 0;}
+    .bild{
+       height: 890px;
+    } */
+   
+} 
+
+@media all and (max-width: 500px){
+    .parent{
+        flex-direction: column;
+    }
+}
